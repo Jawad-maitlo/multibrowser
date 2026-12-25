@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.MultiBrowser" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#10B981</item>
+    </style>
+</resources>
